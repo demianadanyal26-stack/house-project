@@ -1,0 +1,23 @@
+{
+  "best_model": "GradientBoostingRegressor",
+  "results": {
+    "LinearRegression": {
+      "MAE": 970043.4039201646,
+      "RMSE": 1324506.9600914407,
+      "R2": 0.6529242642153174,
+      "CV_R2_mean": 0.6324476415125719
+    },
+    "RandomForestRegressor": {
+      "MAE": 1012762.7518348622,
+      "RMSE": 1389548.3020038765,
+      "R2": 0.6180002671854373,
+      "CV_R2_mean": 0.6195233214827442
+    },
+    "GradientBoostingRegressor": {
+      "MAE": 969687.9265798924,
+      "RMSE": 1302052.7203741414,
+      "R2": 0.6645923977701813,
+      "CV_R2_mean": 0.6104463685911972
+    }
+  }
+}
